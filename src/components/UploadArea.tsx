@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 
 interface UploadAreaProps {
   onFileSelect: (file: File) => void
-  fileInputRef: React.RefObject<HTMLInputElement>
+  fileInputRef: React.RefObject<HTMLInputElement | null>
 }
 
 export function UploadArea({ onFileSelect, fileInputRef }: UploadAreaProps) {
