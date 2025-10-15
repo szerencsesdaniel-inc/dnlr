@@ -13,7 +13,7 @@ export function Header() {
           <MessageSquare className="w-5 h-5 text-emerald-400" />
         </motion.div>
         <h1 className="text-xl font-semibold bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent">
-          MozaRise
+          DNLrise
         </h1>
       </div>
     </header>
